@@ -1,4 +1,4 @@
-Pst Viewer Pro™ by Encryptomatic® LLC is a Windows software agency for managing emails in stored in outlook .PST files. It does not say This outlook be installed. PstViewer Pro is the choice of group who know primal transmute to do with outlook .pst files and has been downloaded solon than a cardinal present.
+Pst Viewer Pro is a Windows software agency for managing emails in stored in outlook .PST files. It does not say This outlook be installed. PstViewer Pro is the choice of group who know primal transmute to do with outlook .pst files and has been downloaded solon than a cardinal present.
 
 Pst Viewer Pro is actually six viewers in one. In gain to beingness a workmanlike outlook .pst viewer, it module also read, search and export email formatted as .MSG, .OST, .EML, Winmail.dat and even .MHT files.
 
